@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_noaa_global_hourly
+    description: Cleaned NOAA Global Hourly observations with parsed encoded weather fields.
+    columns:
+      - name: station_id
+        tests:
+          - not_null
+      - name: observation_timestamp
+        tests:
+          - not_null
+      - name: temperature_c
+        description: Air temperature in Celsius parsed from TMP.
+      - name: dew_point_c
+        description: Dew point in Celsius parsed from DEW.

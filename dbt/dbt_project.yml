@@ -1,0 +1,16 @@
+name: noaa_global_weather_data_warehouse
+version: "1.0.0"
+config-version: 2
+
+profile: noaa_global_weather_data_warehouse
+
+model-paths: ["models"]
+
+models:
+  noaa_global_weather_data_warehouse:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table

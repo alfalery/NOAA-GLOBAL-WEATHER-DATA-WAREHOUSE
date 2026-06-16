@@ -1,0 +1,10 @@
+apache-airflow==2.9.3
+dbt-core==1.8.2
+dbt-postgres==1.8.2
+minio==7.2.7
+pandas==2.2.2
+psycopg2-binary==2.9.9
+pytest==8.2.2
+python-dotenv==1.0.1
+requests==2.32.3
+sqlalchemy==1.4.52

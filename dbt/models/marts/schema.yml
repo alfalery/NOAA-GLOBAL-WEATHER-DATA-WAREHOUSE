@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: fct_weather_hourly
+    description: Hourly weather fact table. Grain is one station and one observation timestamp.
+    columns:
+      - name: station_id
+        tests:
+          - not_null
+      - name: observation_timestamp
+        tests:
+          - not_null
+  - name: mart_station_daily_weather
+    description: Daily weather metrics by station.
+    columns:
+      - name: station_id
+        tests:
+          - not_null
+      - name: observation_date
+        tests:
+          - not_null
+  - name: mart_station_data_quality
+    description: Station-level completeness metrics for important weather fields.
+  - name: top_extreme_weather_days
+    description: Highest-temperature and high-wind daily station observations.

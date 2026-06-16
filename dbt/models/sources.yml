@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: noaa_global_hourly
+        description: Raw NOAA Global Hourly observations loaded from MinIO CSV objects.

@@ -1,0 +1,20 @@
+select
+    station_id,
+    observation_timestamp,
+    observation_date,
+    latitude,
+    longitude,
+    elevation_m,
+    station_name,
+    report_type,
+    temperature_c,
+    dew_point_c,
+    wind_direction_degree,
+    wind_type_code,
+    wind_speed_mps,
+    visibility_m,
+    sea_level_pressure_hpa,
+    source_url,
+    object_path,
+    ingested_at
+from {{ ref('stg_noaa_global_hourly') }}

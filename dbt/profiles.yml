@@ -1,0 +1,12 @@
+noaa_global_weather_data_warehouse:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('POSTGRES_HOST', 'localhost') }}"
+      port: "{{ env_var('POSTGRES_PORT', '5432') | int }}"
+      user: "{{ env_var('POSTGRES_USER', 'weather_user') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD', 'weather_password') }}"
+      dbname: "{{ env_var('POSTGRES_DB', 'weather_warehouse') }}"
+      schema: analytics
+      threads: 4
