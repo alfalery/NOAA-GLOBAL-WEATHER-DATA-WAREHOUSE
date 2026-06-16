@@ -344,24 +344,24 @@ Built an end-to-end NOAA weather data warehouse using Airflow, MinIO, PostgreSQL
 
 ### Airflow DAG Success
 
-![Airflow DAG Success](docs/images/airflow-dag-success.png)
+![Airflow DAG Success](docs/image/airflow-dag-success.png)
 
 ### MinIO Raw Bucket
 
-![MinIO Raw Bucket](docs/images/minio-raw-bucket.png)
+![MinIO Raw Bucket](docs/image/minio-raw-bucket.png)
 
 ### PostgreSQL Warehouse Schemas
 
-![Warehouse Schemas](docs/images/tableplus-schemas.png)
+![Warehouse Schemas](docs/image/tableplus-schemas.png)
 
 ### Row Count by Layer
 
-![Row Count by Layer](docs/images/row-count-by-layer.png)
+![Row Count by Layer](docs/image/row-count-by-layer.png)
 
 ### Daily Weather Mart
 
-![Daily Weather Mart](docs/images/daily-weather-mart.png)
+![Daily Weather Mart](docs/image/daily-weather-mart.png)
 
 ### dbt Lineage Graph
 
-![dbt Lineage Graph](docs/images/dbt-lineage-graph.png)
+![dbt Lineage Graph](docs/image/dbt-lineage-graph.png)
